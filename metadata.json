@@ -1,0 +1,7 @@
+{
+  "name": "THE KAALA - Premium Men's Fashion",
+  "description": "A high-end, Morbi-based e-commerce platform for men's clothing featuring AI-powered virtual try-on technology.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
